@@ -1,0 +1,57 @@
+{
+  "n_rows": 5536,
+  "n_cols": 1371,
+  "n_descriptors": 1360,
+  "n_missing_descriptors": 0,
+  "n_inf_descriptors": 0,
+  "n_duplicate_smiles": 0,
+  "n_zero_variance_descriptors": 6,
+  "zero_variance_cols": [
+    "n11Ring",
+    "n11HRing",
+    "n11ARing",
+    "n11AHRing",
+    "n11FaRing",
+    "n12FaHRing"
+  ],
+  "label_distribution": {
+    "TA98": {
+      "0": 2782,
+      "1": 1676,
+      "-1": 1078
+    },
+    "TA100": {
+      "0": 2721,
+      "1": 2096,
+      "-1": 719
+    },
+    "TA102": {
+      "-1": 4723,
+      "0": 587,
+      "1": 226
+    },
+    "TA1535": {
+      "-1": 2997,
+      "0": 2103,
+      "1": 436
+    },
+    "TA1537": {
+      "-1": 3392,
+      "0": 1779,
+      "1": 365
+    },
+    "Overall": {
+      "1": 3103,
+      "-1": 2202,
+      "0": 231
+    }
+  },
+  "valid_overall_total": 3334,
+  "valid_overall_counts": {
+    "0_non_mutagenic": 231,
+    "1_mutagenic": 3103
+  },
+  "imbalance_ratio_1_to_0": 13.43,
+  "pca_pc1_pc2_explained_pct": 32.41,
+  "pca_10_pcs_cumulative_pct": 52.89
+}

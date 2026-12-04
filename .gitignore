@@ -1,0 +1,11 @@
+# Jangan push file PDF dan laporan riset
+*.pdf
+LAPORAN_RISET_AMES_MUTAGENICITY.md
+LAPORAN_RISET_AMES_MUTAGENICITY.docx
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

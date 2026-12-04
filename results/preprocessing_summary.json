@@ -1,0 +1,14 @@
+{
+  "n_valid_total": 3334,
+  "n_train_internal": 2657,
+  "n_external_test": 677,
+  "train_class_0": 190,
+  "train_class_1": 2467,
+  "test_class_0": 41,
+  "test_class_1": 636,
+  "n_features_initial": 1360,
+  "n_features_removed_zero_var": 26,
+  "n_features_removed_high_corr": 603,
+  "n_features_final": 731,
+  "corr_threshold": 0.95
+}
